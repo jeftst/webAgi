@@ -1,0 +1,13 @@
+{
+    "artigos":[{"artigoEspec":"Agibank tem rating elevado para ‘brAA-’ por agência S&P",
+    "artigoDesconhecido": "999",
+    "todosArtigos":""}
+    ],
+    "log":[{"logEspec":"Artigo especifico encontrado!",
+    "logDesconhecido": "Artigo não encontrado!",
+    "logTodos":"Artigos encontrado!"}],
+
+    "retorno":[{"retornoEspec" : "Agibank tem rating elevado para ‘brAA-’ por agência S&P",
+    "naoEncontrado": "Lamentamos, mas nada foi encontrado para sua pesquisa, tente novamente com outras palavras."}
+    ]
+}

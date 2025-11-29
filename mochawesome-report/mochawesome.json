@@ -1,0 +1,138 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 3,
+    "passes": 3,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-11-29T01:00:31.609Z",
+    "end": "2025-11-29T01:01:00.797Z",
+    "duration": 29188,
+    "testsRegistered": 3,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "62a1ebd4-2f38-48b3-9393-0ef92a6edd30",
+      "title": "",
+      "fullFile": "cypress\\e2e\\webAgi.cy.js",
+      "file": "cypress\\e2e\\webAgi.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "b42f72fa-4faf-4f77-8e7d-e56c36350274",
+          "title": "Botão de pesquisa Blog Agi",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Pesquisar artigos não encontrados.",
+              "fullTitle": "Botão de pesquisa Blog Agi Pesquisar artigos não encontrados.",
+              "timedOut": null,
+              "duration": 9968,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('header', {\n  timeout: 8000\n}).should('be.visible');\ncy.tryClickSearch().then(() => {\n  cy.get('input.search-field').should('be.visible').clear().type(\"999{enter}\");\n});\ncy.existeNoResults().then(existe => {\n  expect(existe).to.eq(true);\n});\ncy.get('.page-content > p').should('have.text', 'Lamentamos, mas nada foi encontrado para sua pesquisa, tente novamente com outras palavras.');\ncy.log('Artigo não encontrado!');",
+              "err": {},
+              "uuid": "0aba2592-2429-49ee-bf75-d4cab9f5a88e",
+              "parentUUID": "b42f72fa-4faf-4f77-8e7d-e56c36350274",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Pesquisar todos os artigos.",
+              "fullTitle": "Botão de pesquisa Blog Agi Pesquisar todos os artigos.",
+              "timedOut": null,
+              "duration": 8103,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('header', {\n  timeout: 8000\n}).should('be.visible');\ncy.tryClickSearch().then(() => {\n  cy.get('input.search-field').should('be.visible').clear().type(\"{enter}\");\n});\ncy.existeNoResults().then(existe => {\n  expect(existe).to.eq(false);\n});\ncy.log('Artigos encontrado!');",
+              "err": {},
+              "uuid": "0745aae7-2425-4031-8085-e124097891b1",
+              "parentUUID": "b42f72fa-4faf-4f77-8e7d-e56c36350274",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Pesquisar artigo especifico",
+              "fullTitle": "Botão de pesquisa Blog Agi Pesquisar artigo especifico",
+              "timedOut": null,
+              "duration": 8552,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('header', {\n  timeout: 8000\n}).should('be.visible');\ncy.tryClickSearch().then(() => {\n  cy.get('input.search-field').should('be.visible').clear().type(\"Agibank tem rating elevado para ‘brAA-’ por agência S&P{enter}\");\n});\ncy.existeNoResults().then(existe => {\n  expect(existe).to.eq(false);\n});\ncy.get('.entry-title').should('have.text', 'Agibank tem rating elevado para ‘brAA-’ por agência S&P');\ncy.log('Artigo especifico encontrado!');",
+              "err": {},
+              "uuid": "75422c9b-3283-4ee1-9ea8-8928c2602f8a",
+              "parentUUID": "b42f72fa-4faf-4f77-8e7d-e56c36350274",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "0aba2592-2429-49ee-bf75-d4cab9f5a88e",
+            "0745aae7-2425-4031-8085-e124097891b1",
+            "75422c9b-3283-4ee1-9ea8-8928c2602f8a"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 26623,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": null,
+      "version": "6.3.2"
+    }
+  }
+}
